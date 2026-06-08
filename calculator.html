@@ -146,6 +146,8 @@
         }
 
         function appendNumber(number) {
+            console.log('Введена цифра:', number);
+
             if (shouldResetDisplay) {
                 currentInput = '0';
                 shouldResetDisplay = false;
@@ -156,6 +158,7 @@
             } else {
                 currentInput += number;
             }
+            console.log('Текущее число:', currentInput);
             updateDisplay();
         }
 
@@ -167,6 +170,7 @@
             
             if (!currentInput.includes('.')) {
                 currentInput += '.';
+                console.log('Текущее число:', currentInput);
                 updateDisplay();
             }
         }
